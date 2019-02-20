@@ -1,1 +1,2 @@
-I recommend we use this wiki to summarize our work and discuss its status. 
+GitHub Wikis is a simple way to let others contribute content. Any GitHub user can create and edit pages to use for documentation, examples, support, or anything you wish.
+
