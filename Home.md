@@ -1,3 +1,1 @@
-Welcome to the JIA-files wiki. 
-
-I Here's where we share stuff for only us to read. 
+I recommend we use this wiki to summarize our work and discuss its status. 
